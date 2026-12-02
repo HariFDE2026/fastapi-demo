@@ -1,0 +1,1 @@
+`main.py` is a small **user authentication API** built with FastAPI and MongoDB. It has two endpoints:
